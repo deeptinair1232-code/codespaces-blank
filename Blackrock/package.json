@@ -1,0 +1,41 @@
+{
+  "name": "blackrock",
+  "version": "1.0.0",
+  "description": "A decentralized trading application for options and AI arbitrage trading.",
+  "main": "backend/app.ts",
+  "scripts": {
+    "start": "ts-node backend/app.ts",
+    "build": "tsc",
+    "test": "jest"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "body-parser": "^1.19.0",
+    "cors": "^2.8.5",
+    "dotenv": "^8.2.0",
+    "express": "^4.17.1",
+    "jsonwebtoken": "^8.5.1",
+    "lucide-react": "^0.545.0",
+    "mongoose": "^5.10.9",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "react-router-dom": "^7.9.4"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.8",
+    "@types/jest": "^26.0.0",
+    "@types/node": "^14.14.31",
+    "jest": "^26.6.3",
+    "ts-node": "^9.1.1",
+    "typescript": "^4.1.2"
+  },
+  "keywords": [
+    "DApp",
+    "trading",
+    "cryptocurrency",
+    "options",
+    "arbitrage"
+  ],
+  "author": "Your Name",
+  "license": "MIT"
+}

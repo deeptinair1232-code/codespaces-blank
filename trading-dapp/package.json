@@ -1,0 +1,37 @@
+{
+  "name": "trading-dapp",
+  "version": "1.0.0",
+  "description": "A decentralized application for trading with admin controls and AI arbitrage features.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node backend/index.js",
+    "build": "tsc",
+    "dev": "nodemon backend/index.ts"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/trading-dapp.git"
+  },
+  "keywords": [
+    "trading",
+    "dapp",
+    "decentralized",
+    "blockchain",
+    "arbitrage",
+    "options"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.17.1",
+    "mongoose": "^5.10.9",
+    "cors": "^2.8.5",
+    "dotenv": "^8.2.0"
+  },
+  "devDependencies": {
+    "typescript": "^4.1.2",
+    "nodemon": "^2.0.4",
+    "@types/node": "^14.14.6",
+    "@types/express": "^4.17.8"
+  }
+}
